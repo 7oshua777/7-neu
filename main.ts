@@ -4,6 +4,8 @@ input.onButtonEvent(Button.A, input.buttonEventClick(), function () {
 input.onPinTouchEvent(TouchPin.P0, input.buttonEventDown(), function () {
 	
 })
+music.play(music.stringPlayable("F A B G C5 F E D ", 250), music.PlaybackMode.UntilDone)
+music.play(music.stringPlayable("- - G - F - - - ", 120), music.PlaybackMode.UntilDone)
 basic.forever(function () {
     music.setTempo(160)
     music.playTone(784, music.beat(BeatFraction.Half))
